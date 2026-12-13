@@ -181,4 +181,4 @@ No license has been specified yet. Contact the author before reusing or redistri
 
 ## Contact
 
-Md Zahangir Alom ([@zahangir83](https://github.com/zahangir83))
+Md Zahangir Alom (malom@stjude.org)([@zahangir83](https://github.com/zahangir83))
