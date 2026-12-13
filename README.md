@@ -1,4 +1,4 @@
-# OOD: Out-of-Distribution Detection for DNA Methylation–Based Tumor Classifiers
+# Enhancing Clinical Classifier Robustness with Deep Representation Learning-Based Out- of-Distribution Detection on DNA Methylation Data 
 
 Code for detecting **out-of-distribution (OOD) samples**, meaning tumors a classifier was never trained on, in deep-learning classifiers built on **DNA methylation (DNAm) array data**. The experiments use two tumor families as each other's "unseen" data:
 
