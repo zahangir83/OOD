@@ -71,7 +71,6 @@ File-name tags show the setup:
 ├── OOD_KNN_*.ipynb                 # k-NN distance OOD scoring
 ├── OOD_MD_*.ipynb                  # Mahalanobis distance OOD scoring
 ├── OOD_RR_*.ipynb                  # Ridge-regression reconstruction-error scoring
-├── OOD_KS_*.ipynb                  # Kolmogorov–Smirnov based scoring (FW / SW)
 ├── OOD_Robust_*.ipynb              # Robust Mahalanobis / Manhattan variants
 ├── OOD_Mahalanobis_sccore_demo.ipynb  # Self-contained Mahalanobis demo on simulated data
 ├── Comparison_Across_OOD_methods_AUROC.ipynb  # Summary figures across methods
@@ -91,7 +90,6 @@ File-name tags show the setup:
 No pinned requirements file is provided. The code was developed on Python 3.8–3.9 and imports the following:
 
 - `numpy`, `pandas`, `scipy`, `scikit-learn`
-- `tensorflow` / `keras`: classifier training and feature extraction
 - `torch`: `OOD_SSD_MD/`
 - `faiss` (`faiss-cpu`): `OOD_SSD_MD/`
 - `umap-learn`, `matplotlib`, `seaborn`, `tqdm`
