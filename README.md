@@ -107,7 +107,7 @@ Some modules under `utils/` and `models/` are general-purpose utilities from rel
 
 ## Data
 
-**Raw methylation data, trained models and extracted features are not included.** `database/` only has probe-index and label/case-ID arrays (for example `probes_ids_50K.npy`, `case_ids.npy`, `y_ac_labels.npy`), which define the 50K probe subset and the sample splits.
+**Due to the size, Raw methylation data and trained models are not included but extracted features** `database/` only has probe-index and label/case-ID arrays (for example `probes_ids_50K.npy`, `case_ids.npy`, `y_ac_labels.npy`), which define the 50K probe subset and the sample splits.
 
 The scripts expect a working layout like this:
 
